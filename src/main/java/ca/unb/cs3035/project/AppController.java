@@ -13,10 +13,12 @@ public class AppController {
                 new FileChooser.ExtensionFilter("All Files", "*.*")
         );
         AppMain.configModel.configFile = fileChooser.showOpenDialog(AppMain.mainWindow);
+        AppMain.configController.init();
     }
 
     @FXML
     public void saveFileToDisk() {
+        AppMain.configController.writeUItoMap();
         AppMain.configModel.fileConfig.save();
     }
 }
