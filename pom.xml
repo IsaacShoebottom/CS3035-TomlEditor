@@ -11,19 +11,21 @@
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <junit.version>5.8.2</junit.version>
+        <junit.version>5.9.0</junit.version>
     </properties>
 
     <dependencies>
         <dependency>
             <groupId>org.openjfx</groupId>
             <artifactId>javafx-controls</artifactId>
-            <version>18.0.1</version>
+            <version>19</version>
+            <scope>compile</scope>
         </dependency>
         <dependency>
             <groupId>org.openjfx</groupId>
             <artifactId>javafx-fxml</artifactId>
-            <version>18.0.1</version>
+            <version>19</version>
+            <scope>compile</scope>
         </dependency>
 
         <dependency>
@@ -48,16 +50,6 @@
             <groupId>com.electronwill.night-config</groupId>
             <artifactId>json</artifactId>
             <version>3.6.6</version>
-        </dependency>
-        <dependency>
-            <groupId>com.electronwill.night-config</groupId>
-            <artifactId>yaml</artifactId>
-            <version>3.6.6</version>
-        </dependency>
-        <dependency>
-            <groupId>org.jfxtras</groupId>
-            <artifactId>jfxtras-menu</artifactId>
-            <version>17-r1</version>
             <scope>compile</scope>
         </dependency>
         <dependency>
