@@ -1,3 +1,15 @@
-number = "1"
+date = 1979-05-31
+array13 = [[4, 2], 8]
+bool = true
+offsetTime = 1979-05-27T20:50:00-08:00
+float = 1.5
+# Test comment
 title = "Test"
+int = 22
+long = 2147483650
+regularTime = 1979-05-31T15:46:00
+array = [1, 2, 3]
+time = 13:32:00
+text = "blah"
+weirdArray = [5, "test", 1979-05-30]
 
