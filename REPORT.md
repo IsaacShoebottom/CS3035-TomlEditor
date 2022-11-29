@@ -31,4 +31,4 @@ I would have liked to add more features, such as hover text using file comments 
 I really enjoyed it. At some points I felt like I was fighting with java to let me do what I wanted to do. This is why you will see that I switched from using FXML files to regular classes for my Views, because fxml loaders were giving me grief. I also felt like MVC did not benefit me all the time, and would have liked to not so strictly tied to down to the MVC architecture.
 
 My video demonstration is in the videos' subfolder. Don't worry I compressed it quite a lot, so it's not too big.
-Microsoft Streams link here as well: 
+Microsoft Streams link here as well: https://web.microsoftstream.com/video/f6e9e54f-34ee-4bf9-9228-b4fc791f68fe
