@@ -28,7 +28,7 @@ public class AppMain extends Application {
         }
 
         FXMLLoader fxmlLoader = new FXMLLoader(AppMain.class.getResource("AppView.fxml"));
-        Scene scene = new Scene(fxmlLoader.load(), 320, 240);
+        Scene scene = new Scene(fxmlLoader.load(), 600, 800);
         stage.setTitle("ConfEd");
         stage.setScene(scene);
         stage.show();
